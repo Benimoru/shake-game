@@ -1,0 +1,9 @@
+<img width="20" height="20" alt="head_left" src="https://github.com/user-attachments/assets/b0604a53-ffde-47e4-9cb8-c5e87a549d33" />
+<img width="20" height="20" alt="head_down" src="https://github.com/user-attachments/assets/58f85513-43b7-4ee0-8baa-ed0fc4226bd3" />
+<img width="20" height="20" alt="food" src="https://github.com/user-attachments/assets/e2f1c93e-b11b-40ce-acb8-bdfa214133dd" />
+<img width="20" height="20" alt="body" src="https://github.com/user-attachments/assets/82635514-2bea-4236-a417-f174d206c83f" />
+<img width="600" height="400" alt="background" src="https://github.com/user-attachments/assets/fcdb6597-ea2d-4a80-a06d-79d9fcefa8a6" />
+<img width="1188" height="641" alt="menu_background" src="https://github.com/user-attachments/assets/2bb5da02-c095-4814-a0ee-3d8991705f7a" />
+<img width="20" height="20" alt="heart" src="https://github.com/user-attachments/assets/8ecbf699-1b6c-4ee8-bb86-ae6b41e92380" />
+<img width="20" height="20" alt="head_up" src="https://github.com/user-attachments/assets/3804eb8a-f39b-460b-8be9-fa6d3e66ca04" />
+<img width="20" height="20" alt="head_right" src="https://github.com/user-attachments/assets/0e6d1164-91fc-412e-ac16-dbb832193f59" />
